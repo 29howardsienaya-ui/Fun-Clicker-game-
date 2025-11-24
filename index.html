@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabi Clicker 🐹</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initGame()">
+
+    <header>
+        <nav>
+            <button onclick="showScreen('home')">Home</button>
+            <button onclick="showScreen('play')">Play</button>
+            <button onclick="showScreen('shop')">Shop</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home-screen" class="game-screen active">
+            <h1>Selamat Datang di Cabi Clicker! 🐢</h1>
+            
+            <div id="home-stats">
+                <h2>Total Koin Anda</h2>
+                <span id="home-coin-count" class="big-coin-display">0</span>
+            </div>
+
+            <p>Kumpulkan koin sebanyak-banyaknya dengan mengklik karakter lucu Anda!</p>
+            
+            <button id="play-button-large" onclick="showScreen('play')">▶️ Mulai Bermain!</button>
+        </section>
+
+        <section id="play-screen" class="game-screen">
+            <div id="stats">
+                <p>Koin: <span id="coin-count">0</span></p>
+                <p>Poin/Klik: <span id="click-power">1</span></p>
+            </div>
+            <div id="click-area">
+                <button id="character-button" onclick="clickCharacter()">🐢</button>
+            </div>
+        </section>
+
+        <section id="shop-screen" class="game-screen">
+            <h2>Toko Cabi 🛍️</h2>
+            <div class="shop-category">
+                <h3>🛠️ Alat Peningkatan Klik</h3>
+                <div id="tool-items" class="shop-list"></div>
+            </div>
+
+            <div class="shop-category">
+                <h3>🐾 Karakter Baru (Mengubah Tampilan)</h3>
+                <div id="character-items" class="shop-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
